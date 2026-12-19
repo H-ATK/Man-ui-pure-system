@@ -1,5 +1,7 @@
 # AGENTS.md — Man-ui-pure-system（系统 UI 库）
 
+> **2026-12-19 ED-60 默认主色**：Pure 系统 UI/桌面默认主题主色/强调色 = `#8384FF`（与编辑器一致）；主题 token/默认值由系统 UI 规划持有；用户可覆盖；不硬编码进内核/合成器；详见 `Pure系统开发\设计文档\12`、编辑器 22 章 ED-60。
+
 > **📢 2026-12-19 设计文档/规划清单已迁入项目仓**：应用+编辑器 UI 规划在 `Man应用ui库\docs\Man应用ui库-开发规划清单.md`；系统 UI 规划以本仓为准；旧 Desktop 路径、workspace 设计镜像已失效。完整迁移表见 `Man语言开发\AGENTS.md` 顶部公告。
 
 > 你在这个目录里只写 **Man 语言系统 UI 库源码**：`C:\Users\20823\Desktop\pure系统ui库`（GitHub `H-ATK/Man-ui-pure-system`）。
