@@ -1,14 +1,16 @@
 # AGENTS.md — Man-ui-pure-system（系统 UI 库）
 
+> **📢 2026-12-19 设计文档/规划清单已迁入项目仓**：应用+编辑器 UI 规划在 `Man应用ui库\docs\Man应用ui库-开发规划清单.md`；系统 UI 规划以本仓为准；旧 Desktop 路径、workspace 设计镜像已失效。完整迁移表见 `Man语言开发\AGENTS.md` 顶部公告。
+
 > 你在这个目录里只写 **Man 语言系统 UI 库源码**：`C:\Users\20823\Desktop\pure系统ui库`（GitHub `H-ATK/Man-ui-pure-system`）。
 >
 > **边界（2026-12-19 用户拆分）**：本仓库 = **Pure 系统 UI 库**（U3/U4、桌面壳/合成器/系统组件）；**应用开发 UI 库另仓**：`H-ATK/Man-ui-application`（本地 `Man应用ui库`）；**嵌入式 UI 库另仓**：`H-ATK/Man-ui-embedded`（本地 `embedded系统ui库`）。本仓库**不是**应用/嵌入式 UI 库；**不得复制/链接应用 UI 或嵌入式 UI 源码**；三仓共享纯 core/包由后续明确约定，当前不假定共用。
 >
 > **当前阶段**：Gate-L 未过；按 D72，语言未过 Gate-L 不写编辑器/Pure 代码。系统 UI 属 **Pure 阶段/系统侧（U3/U4）**；当前只允许文档/契约/骨架，不写实现；具体启动时点按 Pure Gate-S/P 阶段与用户指示。
 >
-> **设计依据**：`C:\Users\20823\Desktop\Pure系统设计文档\系统设计路径.md`、`Pure系统设计文档\` 的 UI/系统边界（09/11/12/17/18 等）、`Man语言设计文档\` 17 章 U 轨道与 24 章平台契约、本仓库自己的规划（待建立，不照搬应用 UI 清单）。
+> **设计依据**：`C:\Users\20823\Desktop\Pure系统开发\设计文档\系统设计路径.md`、`Pure系统开发\设计文档\` 的 UI/系统边界（09/11/12/17/18 等）、`Man语言开发\设计文档\` 17 章 U 轨道与 24 章平台契约、本仓库自己的规划（待建立，不照搬应用 UI 清单）。
 >
-> **开工第一件事**：读 `Pure系统设计文档\系统设计路径.md`、`C:\Users\20823\Desktop\Man三环Gate清单.md`、`Man语言开发\AGENTS.md`、本仓库 `README.md`；先确认系统 UI 的规划/边界，不要直接按应用 UI 清单开工。
+> **开工第一件事**：读 `Pure系统开发\设计文档\系统设计路径.md`、`C:\Users\20823\Desktop\Man语言开发\规划清单\Man三环Gate清单.md`、`Man语言开发\AGENTS.md`、本仓库 `README.md`；先确认系统 UI 的规划/边界，不要直接按应用 UI 清单开工。
 
 ## 🧹 轮末清理测试孤儿进程（强制）
 

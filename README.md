@@ -1,5 +1,7 @@
 # Man-ui-pure-system
 
+> **📢 2026-12-19 设计文档/规划清单已迁入项目仓**：应用+编辑器 UI 规划在 `Man应用ui库\docs\Man应用ui库-开发规划清单.md`；系统 UI 规划以本仓为准；旧 Desktop 路径、workspace 设计镜像已失效。完整迁移表见 `Man语言开发\AGENTS.md` 顶部公告。
+
 Man 语言的**系统 UI 库**（Pure 系统 UI；U3/U4、桌面壳/合成器/系统组件）。
 
 - **应用开发 UI 库**：`H-ATK/Man-ui-application`（本地 `C:\Users\20823\Desktop\Man应用ui库`）；
