@@ -1,0 +1,31 @@
+# AGENTS.md — Man-ui-pure-system（系统 UI 库）
+
+> 你在这个目录里只写 **Man 语言系统 UI 库源码**：`C:\Users\20823\Desktop\pure系统ui库`（GitHub `H-ATK/Man-ui-pure-system`）。
+>
+> **边界（2026-12-19 用户拆分）**：本仓库 = **Pure 系统 UI 库**（U3/U4、桌面壳/合成器/系统组件）；**应用开发 UI 库另仓**：`H-ATK/Man-ui-application`（本地 `Man语言ui库`）。本仓库**不是**应用 UI 库；**不得复制/链接应用 UI 库源码**；是否共享底层 core/包由两仓后续明确约定，当前不假定共用。
+>
+> **当前阶段**：Gate-L 未过；按 D72，语言未过 Gate-L 不写编辑器/Pure 代码。系统 UI 属 **Pure 阶段/系统侧（U3/U4）**；当前只允许文档/契约/骨架，不写实现；具体启动时点按 Pure Gate-S/P 阶段与用户指示。
+>
+> **设计依据**：`C:\Users\20823\Desktop\Pure系统设计文档\系统设计路径.md`、`Pure系统设计文档\` 的 UI/系统边界（09/11/12/17/18 等）、`Man语言设计文档\` 17 章 U 轨道与 24 章平台契约、本仓库自己的规划（待建立，不照搬应用 UI 清单）。
+>
+> **开工第一件事**：读 `Pure系统设计文档\系统设计路径.md`、`C:\Users\20823\Desktop\Man三环Gate清单.md`、`Man语言开发\AGENTS.md`、本仓库 `README.md`；先确认系统 UI 的规划/边界，不要直接按应用 UI 清单开工。
+
+## 🧹 轮末清理测试孤儿进程（强制）
+
+- 每轮结束必须清理本轮测试启动的 `lanc`/`lanc lsp`/`lanc dap`/UI harness/渲染/截图/基准/QEMU/后台脚本等进程；确认无本仓库孤儿；只清自己的，按 PID/命令行核对，禁止无差别按名杀。
+- 先查后杀；清不掉就在汇报中写 PID/命令行/原因并阻塞下一轮；规则与语言仓库 `AGENTS.md` 一致。
+
+## 工作区与提交
+
+- 仓库内只放源码/文档/测试/脚本/配置；生成物、日志、临时文件、备份不入库。
+- 非项目文件/临时文件：`C:\Users\20823\Desktop\Man本地文件\`；大文件：`Man大文件`。
+- GitHub：`https://github.com/H-ATK/Man-ui-pure-system`；本机 SSH 别名 **`gh-man-ui-pure-system`**（不要改回 HTTPS）。
+- 只提交本仓库源码/文档；只推 `main`；不打 tag、不 bump 版本；禁止 `git add -A`/`git reset --hard`/`git push --force`；提交前核对 staged 文件。
+- 本轮改动只 add 自己拥有的文件；系统 UI 的规划/边界变更需与用户确认，并同步到设计文档/三环/工作区镜像。
+- 不写应用 UI 库（`Man-ui-application`）或编译器/Pure 内核源码；缺语言能力登记 OQ/GAP。
+
+## 与其他产品的关系
+
+- **应用开发 UI 库**：`H-ATK/Man-ui-application` → 编辑器/应用消费；本仓库不复制其源码。
+- **Pure 系统**：消费本仓库的系统 UI 库（待系统 UI 发布物定型）；Pure 内核/服务源码在 `Pure系统开发`，本仓库不写内核/驱动。
+- **语言**：`Man语言开发` 提供语言/平台契约能力；系统 UI 缺口按 OQ/GAP 反馈，不改编译器绕过。

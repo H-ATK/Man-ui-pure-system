@@ -3,5 +3,6 @@
 Man 语言的**系统 UI 库**（Pure 系统 UI；U3/U4、桌面壳/合成器/系统组件）。
 
 - **应用开发 UI 库**：`H-ATK/Man-ui-application`（本地 `C:\Users\20823\Desktop\Man语言ui库`）；
-- **本仓库**：系统 UI 库；本地预留目录 `C:\Users\20823\Desktop\pure系统ui库`（待初始化）；
-- 应用 UI 与系统 UI 分仓维护，不互相复制源码；共享边界待系统 UI 规划确定。
+- **本仓库**：系统 UI 库；本地 `C:\Users\20823\Desktop\pure系统ui库`（已初始化；GitHub `H-ATK/Man-ui-pure-system`）；
+- 应用 UI 与系统 UI 分仓维护，不互相复制源码；共享边界待系统 UI 规划确定；
+- 开工规则见本仓库 `AGENTS.md`；系统 UI 的具体规划/启动时点待建立与确认，当前不写实现。
