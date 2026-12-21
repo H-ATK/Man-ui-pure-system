@@ -1,5 +1,7 @@
 # AGENTS.md — Man-ui-pure-system（系统 UI 库）
 
+> **许可证（2026-12-21 用户决定）**：本仓库采用 **MIT + NO CLAUDE License（MITNC-1.0；SPDX `LicenseRef-MITNC-1.0`）**，全文见根目录 `LICENSE`：对除 Anthropic, PBC 及其关联方/代表/爬虫/训练评估管线外的所有人保留 MIT 风格权利，并明确排除 Anthropic。**属 source-available，不是 OSI 开源/FSF 自由软件**；此前文档中“MIT/开源”为历史口径，以 `LICENSE` 为准。
+
 > **2026-12-19 ED-60 默认强调色/深浅模式**：Pure 系统 UI/桌面默认主题主色/基础色 = 白（浅色默认）；支持深色/浅色两套完整主题；默认强调色 = `#8384FF`（与编辑器一致）；主题 token/默认值由系统 UI 规划持有；用户可切换/覆盖；不硬编码进内核/合成器；详见 `Pure系统开发\设计文档\12`、编辑器 22 章 ED-60。
 
 > **📢 2026-12-19 设计文档/规划清单已迁入项目仓**：应用+编辑器 UI 规划在 `Man应用ui库\docs\Man应用ui库-开发规划清单.md`；系统 UI 规划以本仓为准；旧 Desktop 路径、workspace 设计镜像已失效。完整迁移表见 `Man语言开发\AGENTS.md` 顶部公告。
