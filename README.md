@@ -23,10 +23,3 @@ Man 语言的**系统 UI 库**（Pure 系统 UI；U3/U4、桌面壳/合成器/�
 - **性质：source-available，不是 OSI 开源许可证，也不是 FSF 自由软件；GitHub 会显示为 `Other` / custom。**
 - 官方许可证来源：[the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-## D98/D99 库包与验证（2026-12-22 用户批准；规划）
-
-- 系统 UI 库（本仓）最终发布物 = **单文件 `.manpkg`**（kind=ui-system，`supported_modes` 为 ISO/Pure；源码/IR + 可选目标静态对象 + manifest/签名/SBOM）；**不是文件夹、不是 `.so`**；静态链接进系统 UI/ISO；不混入应用/嵌入式 UI。
-- 源码仓不提交 `.manpkg`/构建产物/解包目录；`.manpkg` 发 Releases/registry；开发期 `dev-latest`（D52 不打 tag），正式后 semver；当前只有 README/设计，无实现/包。
-- 消费：ISO/Pure 项目依赖页选择并验证；D97 过滤；`mans.lock` 固定；静态链接；不加载 `.so`；不复制源码。
-- 验证（D99）：签名/哈希/整包内容（所有模块/依赖/预编译对象，不只样例/被调用函数）/符号/ABI/target/模式/禁用 API/宿主 libc/CRT/动态库；编辑器只是前端，包管理器/编译器/链接器/CI 同规则；跑测试仅补充；失败 fail-closed；当前未实现、不宣称已防护。
-- D98/D99 不是 Gate-L/Gate-E must、不新开 Gate；按 GAP-09/11/12/22、GL-08、D97 与 Gate-S 后阶段落地；详见语言 19 §4.21/§4.22、编辑器 26.11。
